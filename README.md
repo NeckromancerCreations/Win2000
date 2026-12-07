@@ -1,12 +1,12 @@
-# Bevel95
+# Win2000
 
-Bevel95 is a Windows 2000 style taskbar and Start menu for Windows 11, written from
-scratch in Rust. It is a separate program that draws every pixel of the old look itself, sharp at
-any screen scale, while today's Windows keeps running underneath. It also brings a classic
-desktop, classic folder windows, and its own Minesweeper, Solitaire and Calculator, each in the
-look you choose.
+A Windows 2000 taskbar and Start menu for Windows 11. This is my Windows 2000 only edition of
+[Bevel95](https://github.com/madkmedia/Bevel95), which is written from scratch in Rust by its
+original author. Credit for the program goes to that project.
 
-(This edition draws Windows 2000 only; earlier releases also drew Windows 95 and 98.)
+It draws every pixel of the old look itself, sharp at any screen scale, while Windows 11 keeps
+running underneath. It also brings a classic desktop, classic folder windows, Minesweeper,
+Solitaire and Calculator. The program is still called Bevel95 in its menus and settings folder.
 
 ## What it does
 
@@ -55,9 +55,8 @@ What it deliberately does **not** do:
 
 ## Download and install
 
-Bevel95 is **one file**, `Bevel95-<version>.exe` (about 15 MB), on the project's Releases page.
-It holds all six programs. The SHA-256 fingerprint of each file is published beside it; to check
-it, run `Get-FileHash Bevel95-<version>.exe` in PowerShell.
+Download `Win2000-Setup-0.1.0.exe` (or a newer version) from this repository's Releases page.
+It holds all six programs.
 
 **Windows warns first**, because the file is not signed and few people have run it yet. Your
 browser may say the file "isn't commonly downloaded": choose **Keep**. When you start it, a blue
@@ -144,6 +143,11 @@ lines of the log. Read them before you paste them.
 
 You need Windows, [Rust](https://www.rust-lang.org/tools/install) (stable, with the MSVC
 toolchain) and Git.
+
+```
+winget install -e --id Rustlang.Rustup
+winget install -e --id Git.Git
+```
 
 ```
 cargo test --workspace
